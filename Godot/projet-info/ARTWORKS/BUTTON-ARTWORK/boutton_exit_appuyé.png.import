@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b34e8ox04b0v7"
-path="res://.godot/imported/image (4).png-e3fef1870120e3b4c7b67417cde9a97c.ctex"
+uid="uid://cqs3d62woj2wg"
+path="res://.godot/imported/boutton_exit_appuyé.png-4bfd8dc8c5108fd6d33a592732329c6c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ARTWORKS/BUTTON-ARTWORK/image (4).png"
-dest_files=["res://.godot/imported/image (4).png-e3fef1870120e3b4c7b67417cde9a97c.ctex"]
+source_file="res://ARTWORKS/BUTTON-ARTWORK/boutton_exit_appuyé.png"
+dest_files=["res://.godot/imported/boutton_exit_appuyé.png-4bfd8dc8c5108fd6d33a592732329c6c.ctex"]
 
 [params]
 
