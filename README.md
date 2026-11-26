@@ -90,7 +90,7 @@ python -m pytest
 - **Pixel art** (planets, Tako, buttons, interface): created by the project team.
 - **Main menu backgrounds**: by [@anasabdin](https://x.com/AnasAbdin).
 - **Other backgrounds and spaceship**: third-party assets, source to be specified, property of their authors.
-- **Game music**: [*Black Souls 2 Soundtrack - Card game*](https://youtu.be/qFKGALOHtwM?si=5j53tZO5m1SvtaV0) (OST from the game developed by Toro). Property of its rights holders.
+- **Game music**: [*Black Souls 2 Soundtrack - Card game*](https://youtu.be/qFKGALOHtwM) (OST from the game developed by Toro). Property of its rights holders.
 
 ## License
 
